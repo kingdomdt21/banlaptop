@@ -1,0 +1,82 @@
+.noidung {
+  margin: 20px;
+  padding: 20px;
+  background-color: white;
+}
+.gia-sp,
+.thongso {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.gia-sp p,
+.gia-sp label {
+  margin: 0;
+  font-size: 20px;
+}
+.gia-sp p {
+  margin-left: 5px;
+  font-weight: bold;
+  color: red;
+}
+.thongso p,
+.thongso label {
+  margin: 0;
+  font-size: 15px;
+}
+.thongso p {
+  margin-left: 5px;
+  border: 2px solid red;
+  padding: 2px;
+}
+.baohanh {
+  margin-top: 30px;
+}
+.baohanh p {
+  margin: 0 5px;
+}
+.khuyenmai {
+  margin-top: 10px;
+  border: 1px solid gray;
+}
+.khuyenmai h5 {
+  background-color: red;
+  color: white;
+  padding: 10px;
+}
+.khuyenmai p {
+  margin-top: 0;
+}
+.mua-container {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+.mua-container button {
+  background-color: red;
+  color: white;
+  border-radius: 10px;
+  padding: 10px;
+  margin-right: 20px;
+}
+.mua-container button p {
+  margin: 0;
+}
+.mua-lienhe {
+  display: flex;
+  flex-direction: column;
+}
+.mua-lienhe a {
+  text-decoration: none;
+  color: black;
+}
+.mua-lienhe a:hover {
+  text-decoration: underline;
+}
+.mua-lienhe a i {
+  color: #4267b2;
+  margin-right: 5px;
+}
+.mua-lienhe a img {
+  margin-right: 5px;
+}

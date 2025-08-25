@@ -1,0 +1,100 @@
+html,body {
+  background-color: wheat;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.logo {
+  font-size: 18px !important;
+}
+.navbar-nav > .nav-item {
+  margin: 0 80px; /* Cách trái phải mỗi bên 30px */
+}
+.slide-ad {
+  margin: 0 auto; /* căn giữa slide */
+  padding: 10px;
+  height: 300px; /* đặt chiều cao mong muốn */
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center; /* căn giữa dọc */
+}
+
+.carousel-inner img {
+  height: 100%; /* co theo chiều cao khung */
+  object-fit: contain; /* hoặc 'contain' nếu muốn ảnh không bị cắt */
+}
+.danhmuc {
+  display: flex;
+  justify-content: space-between; /* Đẩy hai bên ra xa nhau */
+  align-items: center;
+  background-color: #f2f2f2;
+  padding: 0 10px;
+  margin-top: 10px;
+}
+.danhmuc .dleft {
+  font-size: 20px;
+  background-color: red;
+  color: white;
+  padding: 10px;
+  font-weight: bold;
+}
+.danhmuc .dright a {
+  text-decoration: none;
+  color: red;
+}
+.sanpham-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* 5 cột */
+  gap: 20px; /* Khoảng cách giữa các card */
+  padding: 20px;
+}
+.sanpham-grid .sp-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* căn từ trên xuống */
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 100%;
+}
+.sanpham-grid .sp-card img {
+  width: 200px;
+}
+.sanpham-grid .sp-card a {
+  text-decoration: none;
+  color: red;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 10px;
+}
+.sanpham-grid .sp-card a:hover {
+  text-decoration: underline;
+}
+.sanpham-grid .sp-card p {
+  font-size: 13px;
+  padding: 10px;
+  margin-top: auto;
+}
+.sanpham-grid .sp-card .sp-gia {
+  background-color: red;
+  border-radius: 10px;
+  font-size: 18px;
+  color: #ffffff;
+  font-weight: bold;
+  width: auto;
+  display: inline-block;
+  padding: 10px;
+  margin-top: 10px;
+}
+footer
+{
+    padding: 10px;
+    background-color: gray;
+    color: #ffffff;
+}
+footer h4
+{
+    margin-bottom: 30px;
+}
